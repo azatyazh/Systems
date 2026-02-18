@@ -1,0 +1,7 @@
+Write a C program named rainfall.c. 
+The program should prompt the user to enter daily rainfall totals, one per line, until they enter -1. 
+The program should also accept the value T for a "trace" (negligible amount) of rainfall. 
+After the user enters the values, the program should print the total rainfall with two digits to the right of the decimal point. 
+Count T as 0.0. You can assume that the input rainfall totals will be a non-negative int or float with a value less than 10 and 
+with no more than two digits to the right of the decimal point (or T or -1). You must use getchar(), not functions such as scanf 
+or getint that we haven't seen yet. Your rainfall.c file should not depend on any other files
